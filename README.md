@@ -4894,6 +4894,7 @@ For each task, the first column contains non-neural methods (e.g. n-gram, TF-IDF
 - **SWE-Compass**: "SWE-Compass: Towards Unified Evaluation of Agentic Coding Abilities for Large Language Models" [2025-11] [[paper](https://arxiv.org/abs/2511.05459)]
 
 - **OmniCode**: "OmniCode: A Benchmark for Evaluating Software Engineering Agents" [2026-02] [[paper](https://arxiv.org/abs/2602.02262)]
+- **StructEval**: "StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs" [2025-05] [[paper](https://arxiv.org/abs/2505.20139)] [[code](https://github.com/TIGER-AI-Lab/StructEval)]
 
 #### Evaluation Metrics
 
